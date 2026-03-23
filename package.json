@@ -1,0 +1,31 @@
+{
+  "name": "tts-playground-cli",
+  "version": "1.0.1",
+  "description": "Text-to-Speech CLI for Node.js — instant voice in your terminal",
+  "main": "src/index.js",
+  "bin": {
+    "tts": "./bin/tts.js"
+  },
+  "scripts": {
+    "start": "node bin/tts.js"
+  },
+  "keywords": [
+    "text-to-speech",
+    "tts",
+    "cli",
+    "terminal",
+    "voice",
+    "audio",
+    "text to speech cli",
+    "node cli tts",
+    "terminal text to speech"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "ora": "^5.4.1",
+    "say": "^0.16.0"
+  }
+}
